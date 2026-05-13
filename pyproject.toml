@@ -1,0 +1,10 @@
+[project]
+name = "seogu-map-preprocess"
+version = "0.1.0"
+description = "서구 착한가게 데이터 전처리 스크립트"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+]
